@@ -1,0 +1,27 @@
+Jméno: DanielNovy - DN
+
+Tento úkol se týká asymetrické šifry RSA. Při tomto úkolu je dovoleno použití softwaru, ale je nutné ke všem výsledkům dodat podrobný výpočet (zejména k výpočtu mocnění mod N a faktorizace modulu).
+
+Převeďte text svoje iniciály do binárního zápisu (např. JM= 01001001 10010101). Zprávu m vytvořte jako součet všech jedniček v binárním zápisu (např. m=7)
+Vytvořte šifrový text c tak, že zašifrujte zprávu m s použitím veřejného klíče (N,e) = (2047,179).
+Prolomte šifru tak, že faktorizujete N=2047 a poté dopočítáte soukromý klíč (N,d).
+Odevzdejte podrobný postup řešení obou úloh.
+Řešení můžete popsat do pole "Postup řešení" nebo přiložte soubor s řešením. Řešení může být napsané ručně na papír a poté převedeno do digitální formy (skenování, nafocení) a nahráno jako příloha. V tomto případě prosím dbejte na čitelnost textu.
+
+Veřejný klíč (RSA)
+e = 179 N = 2047
+
+Jméno v binární podobě
+Iniciály — např. JM → 01001010 01001101
+
+Zadej jméno v binární formě
+
+
+RSA šifrování
+Název	Odpověď
+m	
+m
+d	
+d
+c	
+c
